@@ -129,7 +129,7 @@ github.com/sapcc/go-api-declarations/limes
 github.com/sapcc/go-api-declarations/limes/rates
 github.com/sapcc/go-api-declarations/limes/resources
 github.com/sapcc/go-api-declarations/liquid
-# github.com/sapcc/go-bits v0.0.0-20261203170234-1369d8cfc216
+# github.com/sapcc/go-bits v0.0.0-20261207105343-eebd8c4cbfc2
 ## explicit; go 1.27
 github.com/sapcc/go-bits/gophercloudext
 github.com/sapcc/go-bits/gopherpolicy
@@ -158,7 +158,7 @@ github.com/spf13/cobra
 # github.com/spf13/pflag v1.0.9
 ## explicit; go 1.12
 github.com/spf13/pflag
-# go.xyrillian.de/gg v1.21.0
+# go.xyrillian.de/gg v1.22.0
 ## explicit; go 1.27
 go.xyrillian.de/gg/assert
 go.xyrillian.de/gg/internal/path
