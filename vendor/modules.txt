@@ -129,7 +129,7 @@ github.com/sapcc/go-api-declarations/limes
 github.com/sapcc/go-api-declarations/limes/rates
 github.com/sapcc/go-api-declarations/limes/resources
 github.com/sapcc/go-api-declarations/liquid
-# github.com/sapcc/go-bits v0.0.0-20261207105343-eebd8c4cbfc2
+# github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063
 ## explicit; go 1.27
 github.com/sapcc/go-bits/gophercloudext
 github.com/sapcc/go-bits/gopherpolicy
@@ -166,11 +166,11 @@ go.xyrillian.de/gg/option
 go.xyrillian.de/gg/options
 go.xyrillian.de/gg/pathrouter
 go.xyrillian.de/gg/testcapture
-# golang.org/x/sys v0.50.0
+# golang.org/x/sys v0.51.0
 ## explicit; go 1.26.0
 golang.org/x/sys/unix
 golang.org/x/sys/windows
-# golang.org/x/text v0.44.0
+# golang.org/x/text v0.45.0
 ## explicit; go 1.26.0
 golang.org/x/text/encoding
 golang.org/x/text/encoding/charmap
